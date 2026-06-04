@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-socketio
+python-multipart
+pyjwt
+bcrypt
+requests
+openai
+radon
+memory-profiler
+psutil

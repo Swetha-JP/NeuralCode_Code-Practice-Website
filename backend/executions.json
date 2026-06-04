@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "8feff6c6-7511-47cb-ab9a-b495276b0869",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 2,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "0262b4c9-c25e-4277-a85b-77e081b97229",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 2,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "fb9e4391-ef32-40f9-9519-5b236d38992c",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 1,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "a5c3e8e0-792c-472f-b496-c0e927eaf5c4",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 1,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "1cd82ccc-0b94-4ce1-b022-eda69330a31d",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\r\nF(0) = 0\r\nF(1) = 1\r\nF(2) = 1\r\nF(3) = 2\r\nF(4) = 3\r\nF(5) = 5\r\nF(6) = 8\r\nF(7) = 13\r\nF(8) = 21\r\nF(9) = 34\r\n",
+    "error_message": "",
+    "execution_time": 128,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "75a5771b-ade9-47d0-b8f3-4071ba87e8d7",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\r\nF(0) = 0\r\nF(1) = 1\r\nF(2) = 1\r\nF(3) = 2\r\nF(4) = 3\r\nF(5) = 5\r\nF(6) = 8\r\nF(7) = 13\r\nF(8) = 21\r\nF(9) = 34\r\n",
+    "error_message": "",
+    "execution_time": 110,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "0c21634c-d56b-407d-99b7-35efb8d57a3b",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Optimized Fibonacci with memoization\nmemo = {}\n\ndef fibonacci(n):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fibonacci(n-1) + fibonacci(n-2)\n    return memo[n]\n\n# Example usage\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\r\nF(0) = 0\r\nF(1) = 1\r\nF(2) = 1\r\nF(3) = 2\r\nF(4) = 3\r\nF(5) = 5\r\nF(6) = 8\r\nF(7) = 13\r\nF(8) = 21\r\nF(9) = 34\r\n",
+    "error_message": "",
+    "execution_time": 212,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "d0a26ea1-3e9a-4203-9c61-bd25e7d23095",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\r\nF(0) = 0\r\nF(1) = 1\r\nF(2) = 1\r\nF(3) = 2\r\nF(4) = 3\r\nF(5) = 5\r\nF(6) = 8\r\nF(7) = 13\r\nF(8) = 21\r\nF(9) = 34\r\n",
+    "error_message": "",
+    "execution_time": 169,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "60fe59a5-441e-45e5-aa1c-d1d6460dfcaa",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "  File \"C:\\Users\\jpswe\\OneDrive\\Desktop\\datascience_project\\backend\\temp_c5dcbac5-afab-47e4-863e-df74eeea1a6c.py\", line 1\r\n    // Welcome to NeuralCode!\r\n    ^^\r\nSyntaxError: invalid syntax\r\n",
+    "execution_time": 173,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "f6dd9756-1dec-439c-b165-ab8b3f240d62",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\r\nF(0) = 0\r\nF(1) = 1\r\nF(2) = 1\r\nF(3) = 2\r\nF(4) = 3\r\nF(5) = 5\r\nF(6) = 8\r\nF(7) = 13\r\nF(8) = 21\r\nF(9) = 34\r\n",
+    "error_message": "",
+    "execution_time": 119,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "763ded9a-2740-469e-a696-a47212191be1",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "Compilation failed: [WinError 2] The system cannot find the file specified",
+    "execution_time": 12,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "146fd30c-370e-4b05-b1a0-022fe8ed8759",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "g++ compiler not found. Install MinGW-w64 or Visual Studio Build Tools for C++",
+    "execution_time": 9,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "39af395f-9a27-4544-bf03-553ed52e3619",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "No C++ compiler found. Install MinGW-w64 from https://www.mingw-w64.org/ or Visual Studio Build Tools with C++ workload",
+    "execution_time": 12,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "a616c1f9-4e49-4746-90c9-defcfcd1522a",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "No C++ compiler found. Install MinGW-w64 from https://www.mingw-w64.org/ or Visual Studio Build Tools with C++ workload",
+    "execution_time": 13,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "b03f6971-ebcc-4cda-a5e6-ddb7364cbe95",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "No C++ compiler found. Install MinGW-w64 from https://www.mingw-w64.org/ or Visual Studio Build Tools with C++ workload",
+    "execution_time": 15,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "c30e0426-4fc6-40b6-8250-d206ff45d646",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "\u26a1 C++ Simulation:\nFibonacci sequence:\nF(\n\n\ud83d\udca1 Install g++ compiler for full execution",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "2da5917f-c8be-43f9-9539-1f2ee71be392",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "\u26a1 C++ Simulation:\nFibonacci sequence:\nF(\n\n\ud83d\udca1 Install g++ compiler for full execution",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "5f50497f-4363-4bb7-8779-ac765ca89759",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "\u26a1 C++ Simulation:\nFibonacci sequence:\nF(\n\n\ud83d\udca1 Install g++ compiler for full execution",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "30fb2825-17ec-4ea9-a736-ff21d018ab49",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1471,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "7f7f0006-cf45-47a3-ab04-238a2535ef06",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your JavaScript code here\n\nfunction fibonacci(n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\n// Try running this code\nconsole.log(\"Fibonacci sequence:\");\nfor (let i = 0; i < 10; i++) {\n    console.log(`F(${i}) = ${fibonacci(i)}`);\n}",
+    "language": "javascript",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1299,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "cda61d92-2e51-4fba-a7ab-03943b4a68bb",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 947,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Found recursive function - O(2^n) time",
+        "Found a for loop iterating over range - O(n) time"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "865bdfd1-3fce-45fc-b3eb-7c761b2f696b",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <stdio.h>\nint main(void)\n{\n    int arr[1000];\n    int a = 1, b = 5, c = 25, d = 7;\n\n    // Calculating a constant expression\n    // for each iteration is not good.\n    for (int i = 0; i < 1000; ++i) {\n        arr[i] = (((c % d) * a / b) % d) * i;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 941,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "5123c480-7554-4a5f-8402-7dac97a40abf",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <stdio.h>\nint main(void)\n{\n    int arr[1000];\n    int a = 1, b = 5, c = 25, d = 7;\n\n    // Calculating a constant expression\n    // for each iteration is not good.\n    for (int i = 0; i < 1000; ++i) {\n        arr[i] = (((c % d) * a / b) % d) * i;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 989,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "Unknown",
+      "space_complexity": "Unknown",
+      "explanation": [
+        "Code contains syntax errors"
+      ],
+      "optimization_score": 0,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "1489ac59-a3bb-419a-a182-6bc77452b462",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <stdio.h>\nint main(void)\n{\n    int arr[1000];\n    int a = 1, b = 5, c = 25, d = 7;\n\n    // Calculating a constant expression\n    // for each iteration is not good.\n    for (int i = 0; i < 1000; ++i) {\n        arr[i] = (((c % d) * a / b) % d) * i;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 2091,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Nested loops detected",
+        "Data structures detected"
+      ],
+      "optimization_score": 60,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "d8949690-eed6-49a2-a181-7fd0a3ac0f55",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "file0.code.cpp: In function 'bool isPrime(int)':\nfile0.code.cpp:3:26: error: 'sqrt' was not declared in this scope\n    3 |     for (int i = 2; i <= sqrt(n); i++) {\n      |                          ^~~~\nchmod: cannot access 'a.out': No such file or directory\n",
+    "execution_time": 1651,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Nested loops detected",
+        "Constant space usage",
+        "Conditional logic present"
+      ],
+      "optimization_score": 60,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "906e36d8-560b-4401-8aa4-64bd0b211307",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 2013,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Exponential recursion detected",
+        "Found for loop - O(n) time",
+        "Output operations detected",
+        "Built-in 'range' - O(1)",
+        "Output operations detected",
+        "Contains 1 function(s)",
+        "Contains 1 loop(s)",
+        "Contains 1 conditional(s)",
+        "Constant space usage",
+        "Fibonacci sequence algorithm"
+      ],
+      "optimization_score": -10,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "d4fa1a71-d847-4b68-bfed-8a4f5a45f8a3",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\nusing namespace std;\n\nint fibonacci(int n) {\n    if (n <= 1) return n;\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    cout << \"Fibonacci sequence:\" << endl;\n    for (int i = 0; i < 10; i++) {\n        cout << \"F(\" << i << \") = \" << fibonacci(i) << endl;\n    }\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 2175,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "e2f45a79-15fd-4c35-9ae3-36c2d96bde9f",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "file0.code.cpp: In function 'bool isPrime(int)':\nfile0.code.cpp:3:26: error: 'sqrt' was not declared in this scope\n    3 |     for (int i = 2; i <= sqrt(n); i++) {\n      |                          ^~~~\nchmod: cannot access 'a.out': No such file or directory\n",
+    "execution_time": 1466,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "e41856ae-da33-4f29-bbf1-624a6c4952bb",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "file0.code.cpp: In function 'bool isPrime(int)':\nfile0.code.cpp:3:26: error: 'sqrt' was not declared in this scope\n    3 |     for (int i = 2; i <= sqrt(n); i++) {\n      |                          ^~~~\nchmod: cannot access 'a.out': No such file or directory\n",
+    "execution_time": 1659,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "12dcc913-177d-4538-a5e8-9c0785b79b64",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "file0.code.cpp: In function 'bool isPrime(int)':\nfile0.code.cpp:3:26: error: 'sqrt' was not declared in this scope\n    3 |     for (int i = 2; i <= sqrt(n); i++) {\n      |                          ^~~~\nchmod: cannot access 'a.out': No such file or directory\n",
+    "execution_time": 1525,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "f92bba75-9a0a-48c3-b617-c57c5cdf95f3",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1496,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Exponential recursion detected",
+        "Found for loop - O(n) time",
+        "Output operations detected",
+        "Built-in 'range' - O(1)",
+        "Output operations detected",
+        "Contains 1 function(s)",
+        "Contains 1 loop(s)",
+        "Contains 1 conditional(s)",
+        "Constant space usage",
+        "Fibonacci sequence algorithm"
+      ],
+      "optimization_score": -10,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "4c6a7572-c74f-4d33-954b-39498b2e439e",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "  File \"/piston/jobs/97307549-5173-4cc7-92a6-3982881e1818/file0.code\", line 1\n    bool isPrime(int n) {\n                 ^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n",
+    "execution_time": 1582,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "aeff09b5-241f-4632-9363-0bcf90aad873",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "  File \"/piston/jobs/e40a4e00-6e88-4ea7-9eb5-4f73e4412138/file0.code\", line 1\n    bool isPrime(int n) {\n                 ^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n",
+    "execution_time": 1488,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "3879877e-bc62-464b-8312-872de4836125",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "bool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "",
+    "error_message": "file0.code.cpp: In function 'bool isPrime(int)':\nfile0.code.cpp:3:26: error: 'sqrt' was not declared in this scope\n    3 |     for (int i = 2; i <= sqrt(n); i++) {\n      |                          ^~~~\nchmod: cannot access 'a.out': No such file or directory\n",
+    "execution_time": 3106,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Constant time operations",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 90,
+      "is_optimized": true
+    }
+  },
+  {
+    "id": "deff7e27-d620-44f7-91ee-efe239de17a2",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\n\n// Function to check if a number is prime efficiently\n// Time Complexity: O(\u221an)\n// Space Complexity: O(1)\nbool isPrime(int n) {\n    if (n <= 1)\n        return false;\n\n    for (int i = 2; i <= sqrt(n); i++) {  // check only up to \u221an\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n\nint main() {\n    int num;\n    cout << \"Enter a number: \";\n    cin >> num;\n\n    if (isPrime(num))\n        cout << num << \" is a Prime number.\";\n    else\n        cout << num << \" is NOT a Prime number.\";\n\n    return 0;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter a number: 0 is NOT a Prime number.",
+    "error_message": "",
+    "execution_time": 2220,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Loop detected",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 75,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "4d74c815-c9c6-4ec2-b4eb-4dd176759d10",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "// Welcome to NeuralCode!\n// Write your C++ code here\n\n#include <iostream>\n#include <cmath>\nusing namespace std;\n\nbool isPrime(int n) {\n    if (n <= 1) return false;\n    for (int i = 2; i <= sqrt(n); i++) {\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n\nint main() {\n    cout << \"Prime numbers up to 20:\" << endl;\n    for (int i = 2; i <= 20; i++) {\n        if (isPrime(i)) {\n            cout << i << \" \";\n        }\n    }\n    cout << endl;\n    return 0;\n}",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Prime numbers up to 20:\n2 3 5 7 11 13 17 19 \n",
+    "error_message": "",
+    "execution_time": 2535,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Loop detected",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 75,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "e15c3a26-93bb-44c8-a68e-002f43bda749",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\nusing namespace std;\n\n// Function to check if a number is prime inefficiently\n// Time Complexity: O(n)\n// Space Complexity: O(1)\nbool isPrime(int n) {\n    if (n <= 1)\n        return false;\n\n    for (int i = 2; i < n; i++) {  // check all numbers up to n-1\n        if (n % i == 0)\n            return false;\n    }\n    return true;\n}\n\nint main() {\n    int num;\n    cout << \"Enter a number: \";\n    cin >> num;\n\n    if (isPrime(num))\n        cout << num << \" is a Prime number.\";\n    else\n        cout << num << \" is NOT a Prime number.\";\n\n    return 0;\n}\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter a number: 0 is NOT a Prime number.",
+    "error_message": "",
+    "execution_time": 2119,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Loop detected",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 75,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "87e0794b-e588-4794-9ff0-cdae424e2f57",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: Enter pattern: Pattern found at index 0\n",
+    "error_message": "",
+    "execution_time": 1766,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Loop detected",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 75,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "3b6260ad-f2f8-4b4e-9bd0-50fb00bc6cfc",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: Enter pattern: Pattern found at index 0\n",
+    "error_message": "",
+    "execution_time": 1848,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Loop detected",
+        "Data structures detected",
+        "Conditional logic"
+      ],
+      "optimization_score": 75,
+      "is_optimized": false
+    }
+  },
+  {
+    "id": "4eb6b452-70e2-4c06-be7a-d96adc8efc04",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "\ud83d\udcdd Interactive C++ Program Simulation:\n\nEnter text: [Simulated: \"hello world\"]\nEnter pattern: [Simulated: \"world\"]\nPattern found at index 6\n\n\ud83d\udca1 This program searches for patterns in text using naive string matching\n\u26a1 Time Complexity: O(n*m) where n=text length, m=pattern length\n\ud83d\udd27 To run with real input, use a local C++ compiler",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "13bb8b6f-41fd-4c48-9854-dcf7620e2659",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1791,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "Pattern analysis: detected 1 algorithms",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "0d4033cb-936c-48e9-9618-5172c4525b3b",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1712,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "Pattern analysis: detected 1 algorithms",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "58303e74-c68a-41a4-8090-ce6b5930d6d7",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1618,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "Pattern analysis: detected 1 algorithms",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "6887db38-1f62-4339-821e-3e482a404202",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1530,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "Pattern analysis: detected 1 algorithms",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "edf97a25-99e2-4efd-9996-e652e3733504",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "\ud83d\udcdd Interactive C++ Program Simulation:\n\nEnter text: [Simulated: \"hello world\"]\nEnter pattern: [Simulated: \"world\"]\nPattern found at index 6\n\n\ud83d\udca1 This program searches for patterns in text using naive string matching\n\u26a1 Time Complexity: O(n*m) where n=text length, m=pattern length\n\ud83d\udd27 To run with real input, use a local C++ compiler",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "7f4a86db-0914-445d-827c-56cadba59a34",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "badd5a7a-4293-422d-920f-5826a02f9757",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "d8c0bf0b-7a1d-49b4-93b5-f96db13f0e0d",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "bde15016-a3ca-467d-b1cf-1bbb6dde58b1",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1643,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "AST analysis: 1 loops, 1 functions",
+        "Pattern analysis: detected 1 algorithms",
+        "Heuristic analysis: 10 lines, 320 characters"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Add memoization to reduce exponential complexity",
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "3eb99fea-06e9-4027-88d5-a1edd5da937a",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "id": "8100e3ad-4f6e-47c2-a5e7-3487be04c8fc",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 2,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "b1273332-a341-412a-a86e-f8b74bf52234",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 0,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "65df04f4-4b90-4bd1-be4b-fe057e25bb40",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 67,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "472eb649-ac56-4b41-a670-bd71d597e1cc",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 15,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "3a457341-7f56-41ec-adbf-11c6deb752db",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 31,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "bfb73b49-423e-4ece-a932-dee087be909b",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 2266,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "Pattern analysis: detected 1 algorithms",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Add memoization to reduce exponential complexity",
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming"
+      ],
+      "algorithms": [
+        "fibonacci",
+        "fibonacci_recursive"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "967e3283-da24-4f9e-825f-09cae80d4a8f",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 67,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Pattern analysis: detected 0 algorithms",
+        "Heuristic analysis: 36 lines, 881 characters"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "f2db14c8-7578-4287-9408-9b4f3170b5a6",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 155,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "3509421e-6889-4005-9c58-a422d15f8913",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 204,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "e8e2d966-4a8d-4414-95eb-f2a4ff196154",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: hello world\nEnter pattern: world\nPattern found at index 6",
+    "error_message": "",
+    "execution_time": 180,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "8fd7ea69-5030-4300-9f0b-832b261ec384",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: Enter pattern: Pattern found at index 6\n",
+    "error_message": "",
+    "execution_time": 1677,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": true
+  },
+  {
+    "id": "e2e8a9cb-6019-46ae-bbc9-7ea3520fa8b0",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "",
+    "output": "Enter text: Enter pattern: Pattern found at index 6\n",
+    "error_message": "",
+    "execution_time": 1872,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": true
+  },
+  {
+    "id": "a18d31c0-5bea-40ab-8df3-7f0ef033a738",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "ABABDABACDABABCABAB\nABABCABAB\n",
+    "output": "Enter text: Enter pattern: Pattern found at index 10\n",
+    "error_message": "",
+    "execution_time": 1806,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": true
+  },
+  {
+    "id": "7cd2daca-7f74-4303-a6ad-c1c77450f796",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\n// Naive pattern searching function\nvoid naiveSearch(string text, string pattern) {\n    int n = text.length();\n    int m = pattern.length();\n    bool found = false;\n\n    // Slide pattern over text\n    for (int i = 0; i <= n - m; i++) {\n        int j;\n        for (j = 0; j < m; j++) {\n            if (text[i + j] != pattern[j])\n                break;\n        }\n        if (j == m) { // match found\n            cout << \"Pattern found at index \" << i << endl;\n            found = true;\n        }\n    }\n\n    if (!found)\n        cout << \"Pattern not found.\" << endl;\n}\n\nint main() {\n    string text, pattern;\n    cout << \"Enter text: \";\n    getline(cin, text);\n    cout << \"Enter pattern: \";\n    getline(cin, pattern);\n\n    naiveSearch(text, pattern);\n\n    return 0;\n}\n\n/*\nTime Complexity: O(n * m)\nSpace Complexity: O(1)\n*/\n",
+    "language": "cpp",
+    "input_data": "HELLOHELLO\nBYE\n",
+    "output": "Enter text: Enter pattern: Pattern not found.\n",
+    "error_message": "",
+    "execution_time": 1659,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "Heuristic analysis: 36 lines, 881 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 67,
+      "suggestions": [
+        "Code appears well structured",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": true
+  },
+  {
+    "id": "fc8c290b-173b-4a79-ad18-8ad663026881",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 2092,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "AST analysis: 1 loops, 1 functions",
+        "Pattern analysis: detected 1 algorithms"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "bea93ab3-93fb-4f46-9183-91a450855ec9",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "Fibonacci sequence:\nF(0) = 0\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 5\nF(6) = 8\nF(7) = 13\nF(8) = 21\nF(9) = 34\n",
+    "error_message": "",
+    "execution_time": 1960,
+    "status": "success",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "AST analysis: 1 loops, 1 functions",
+        "Pattern analysis: detected 1 algorithms"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci_recursive",
+        "fibonacci"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "a99a4894-4ddd-4469-9e27-af1177ab66bc",
+    "user_id": "2193078a-466b-42d0-9e5d-627bee1cf3c4",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "  File \"/piston/jobs/710478bf-fd4f-46be-8943-46427804408d/file0.code\", line 5\n    if n <= 1\n             ^\nSyntaxError: expected ':'\n",
+    "execution_time": 1815,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 319 characters",
+        "Pattern analysis: detected 1 algorithms"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Use memoization or dynamic programming",
+        "Code structure appears reasonable"
+      ],
+      "algorithms": [
+        "fibonacci_recursive"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "9d944959-886d-40a1-89e7-de28588d885d",
+    "user_id": "794adcf6-b0ca-482e-8b8a-443153bf13e0",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 1817,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Pattern analysis: detected 1 algorithms",
+        "Heuristic analysis: 10 lines, 320 characters",
+        "AST analysis: 1 loops, 1 functions"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Add memoization to reduce exponential complexity",
+        "Code structure appears reasonable",
+        "Use memoization or dynamic programming"
+      ],
+      "algorithms": [
+        "fibonacci",
+        "fibonacci_recursive"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "8636b82c-6ee4-4975-860b-e1bf3cf2f770",
+    "user_id": "794adcf6-b0ca-482e-8b8a-443153bf13e0",
+    "code": "# Welcome to NeuralCode!\n# Write your Python code here and see real-time analysis\n\ndef fibonacci(n):\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Try running this code and see the complexity analysis\nprint(\"Fibonacci sequence:\")\nfor i in range(10):\n    print(f\"F({i}) = {fibonacci(i)}\")\n",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 1761,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "explanation": [
+        "Heuristic analysis: 10 lines, 320 characters",
+        "AST analysis: 1 loops, 1 functions",
+        "Pattern analysis: detected 1 algorithms"
+      ],
+      "optimization_score": 25,
+      "suggestions": [
+        "Use memoization or dynamic programming",
+        "Code structure appears reasonable",
+        "Add memoization to reduce exponential complexity"
+      ],
+      "algorithms": [
+        "fibonacci",
+        "fibonacci_recursive"
+      ],
+      "is_optimized": false,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  },
+  {
+    "id": "7c8766d8-8f49-4e8e-a85f-655172cefacf",
+    "user_id": "794adcf6-b0ca-482e-8b8a-443153bf13e0",
+    "code": "print(\"abc\")",
+    "language": "python",
+    "input_data": "",
+    "output": "",
+    "error_message": "",
+    "execution_time": 1702,
+    "status": "error",
+    "complexity_result": {
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "explanation": [
+        "AST analysis: 0 loops, 0 functions",
+        "Heuristic analysis: 1 lines, 12 characters",
+        "Pattern analysis: detected 0 algorithms"
+      ],
+      "optimization_score": 88,
+      "suggestions": [
+        "Code structure appears reasonable",
+        "Code appears well structured"
+      ],
+      "algorithms": [],
+      "is_optimized": true,
+      "validation": {
+        "confidence": 98.0,
+        "is_validated": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "interactive": false
+  }
+]
